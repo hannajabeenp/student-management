@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Management System</h1>
+
+    <!-- Search and Filter Section -->
+    <section>
+        <h2>Search & Filter Students</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search student by name"
+        >
+
+        <select id="filterStatus">
+            <option value="all">All Students</option>
+            <option value="Active">Active Students</option>
+            <option value="Inactive">Inactive Students</option>
+        </select>
+
+        <select id="filterCourse">
+            <option value="all">All Courses</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Data Analytics">Data Analytics</option>
+            <option value="Physics">Physics</option>
+        </select>
+    </section>
+
+    <!-- Statistics Section -->
+    <section>
+        <h2>Statistics</h2>
+
+        <p>Total Students: <span id="totalStudents">0</span></p>
+        <p>Active Students: <span id="activeStudents">0</span></p>
+        <p>Average Mark: <span id="averageMark">0</span></p>
+        <p>Highest Mark: <span id="highestMark">0</span></p>
+        <p>Lowest Mark: <span id="lowestMark">0</span></p>
+    </section>
+
+    <!-- Add Student Section -->
+    <section>
+        <h2>Add Student</h2>
+
+        <form id="studentForm">
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Student Name"
+            >
+
+            <input
+                type="number"
+                id="studentAge"
+                placeholder="Age"
+            >
+
+            <select id="studentCourse">
+                <option value="">Select Course</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Data Analytics">Data Analytics</option>
+                <option value="Physics">Physics</option>
+            </select>
+
+            <input
+                type="number"
+                id="studentMark"
+                placeholder="Mark"
+            >
+
+            <select id="studentStatus">
+                <option value="Active">Active</option>
+                <option value="Inactive">Inactive</option>
+            </select>
+
+            <button type="submit">Add Student</button>
+
+        </form>
+    </section>
+
+    <!-- Student Display Section -->
+    <section>
+        <h2>Students</h2>
+
+        <table border="1">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Course</th>
+                    <th>Mark</th>
+                    <th>Grade</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTableBody">
+                <!-- Students will be displayed here using JavaScript -->
+            </tbody>
+
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
